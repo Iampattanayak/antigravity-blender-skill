@@ -1,0 +1,19 @@
+{
+  "objects": {
+    "Terrain": "Terrain",
+    "Path": "Path",
+    "Deck": "Deck",
+    "Sun": "Sun",
+    "CarRoot": "CarRoot",
+    "mycar_body": "mycar_body"
+  },
+  "collections": {
+    "LIBRARY": "LIBRARY",
+    "Scatter": "Scatter",
+    "Car": "Car",
+    "Lighting": "Lighting"
+  },
+  "materials": {
+    "AE_15th_Leafs_Soil_Ground": "AE_15th_Leafs_Soil_Ground"
+  }
+}

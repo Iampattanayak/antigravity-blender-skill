@@ -1,0 +1,15 @@
+{
+  "objects": {
+    "Sketchfab_model": "Sketchfab_model",
+    "CarRig": "CarRig",
+    "FogVolume": "FogVolume",
+    "SnowFall": "SnowFall",
+    "SnowFlake": "SnowFlake"
+  },
+  "collections": {
+    "Car": "Car",
+    "Lib": "Lib",
+    "Set": "Set",
+    "Ground": "Ground"
+  }
+}

@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Blender backups, caches & local project outputs
+*.blend1
+*.blend2
+*.blend@
+*.bphys
+*.log
+status.json
+render/
+frames/
+frames_*/
+previews/
+stills/
+shots/
+video/
+downloads/
+quarantine/
+assets/
+audio/src/
+audio/stems/
+audio/norm/
+audio/*.wav
+audio/*.mp3
+audio/motion.json
+
+# Upstream reference clone (has its own nested .git directory)
+upstream-claude-blender-skills/
+
+# Secrets & environment files
+.env
+.env.*
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/

@@ -1,0 +1,100 @@
+{
+  "profiles": {
+    "DRAFT": {
+      "label": "Draft (Fast Preview / Low VRAM)",
+      "description": "Fast layout, composition, and motion verification with minimal GPU/CPU cost.",
+      "resolution_scale_pct": 50,
+      "max_width": 960,
+      "max_height": 540,
+      "cycles": {
+        "samples": 24,
+        "adaptive_sampling": true,
+        "adaptive_threshold": 0.05,
+        "adaptive_min_samples": 8,
+        "use_denoising": true,
+        "prefer_optix_denoiser": false,
+        "use_simplify": true,
+        "texture_limit_render": "1024",
+        "texture_limit_viewport": "512",
+        "max_bounces": 4,
+        "diffuse_bounces": 1,
+        "glossy_bounces": 2,
+        "transmission_bounces": 2,
+        "volume_bounces": 0,
+        "transparent_max_bounces": 6,
+        "volume_step_rate": 6.0,
+        "use_persistent_data": true
+      },
+      "eevee": {
+        "taa_render_samples": 8
+      },
+      "use_motion_blur": false,
+      "color_depth": "8",
+      "file_format": "PNG"
+    },
+    "BALANCED": {
+      "label": "Balanced (6-8 GB VRAM / Moderate Render Cost)",
+      "description": "Production lighting and look-dev with VRAM-conscious texture limits and adaptive sampling.",
+      "resolution_scale_pct": 100,
+      "max_width": 1920,
+      "max_height": 1080,
+      "cycles": {
+        "samples": 64,
+        "adaptive_sampling": true,
+        "adaptive_threshold": 0.02,
+        "adaptive_min_samples": 16,
+        "use_denoising": true,
+        "prefer_optix_denoiser": false,
+        "use_simplify": true,
+        "texture_limit_render": "2048",
+        "texture_limit_viewport": "1024",
+        "max_bounces": 6,
+        "diffuse_bounces": 2,
+        "glossy_bounces": 3,
+        "transmission_bounces": 4,
+        "volume_bounces": 0,
+        "transparent_max_bounces": 12,
+        "volume_step_rate": 4.0,
+        "use_persistent_data": true
+      },
+      "eevee": {
+        "taa_render_samples": 16
+      },
+      "use_motion_blur": true,
+      "color_depth": "16",
+      "file_format": "PNG"
+    },
+    "FINAL": {
+      "label": "Final (Original Production Quality)",
+      "description": "Preserves original skill resolution, sample budget, and full-detail settings.",
+      "resolution_scale_pct": 100,
+      "max_width": null,
+      "max_height": null,
+      "cycles": {
+        "samples": null,
+        "adaptive_sampling": true,
+        "adaptive_threshold": 0.01,
+        "adaptive_min_samples": 32,
+        "use_denoising": true,
+        "prefer_optix_denoiser": true,
+        "use_simplify": false,
+        "texture_limit_render": "OFF",
+        "texture_limit_viewport": "2048",
+        "max_bounces": null,
+        "diffuse_bounces": null,
+        "glossy_bounces": null,
+        "transmission_bounces": null,
+        "volume_bounces": null,
+        "transparent_max_bounces": null,
+        "volume_step_rate": null,
+        "use_persistent_data": true
+      },
+      "eevee": {
+        "taa_render_samples": 32
+      },
+      "use_motion_blur": true,
+      "color_depth": "16",
+      "file_format": "PNG"
+    }
+  }
+}

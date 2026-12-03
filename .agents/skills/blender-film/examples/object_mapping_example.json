@@ -1,0 +1,21 @@
+{
+  "objects": {
+    "Drone Empty": "Drone Empty",
+    "Spider-Man Empty": "Spider-Man Empty",
+    "Atmosphere": "Atmosphere",
+    "CAM_ROOF": "CAM_ROOF",
+    "Camera": "Camera",
+    "CAM_LOW": "CAM_LOW",
+    "CAM_HERO": "CAM_HERO",
+    "CAM_AERIAL": "CAM_AERIAL"
+  },
+  "collections": {
+    "CITY": "CITY",
+    "FAR CITY": "FAR CITY",
+    "STREET": "STREET",
+    "NIGHT LIGHTS": "NIGHT LIGHTS",
+    "DRONE": "DRONE",
+    "PROP LIBRARY": "PROP LIBRARY",
+    "PROP_tree_small_02": "PROP_tree_small_02"
+  }
+}
